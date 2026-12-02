@@ -7,7 +7,7 @@
 <script>
 document.getElementById('f').addEventListener('submit', function(e){
   e.preventDefault();
-  fetch('https://script.google.com/macros/s/AKfycbxM8AwxUnIhYtE1PzH63tOXy9-f-gF5BqAzFKiHYfGfSHsBMfodcIjQzdZ2T3It4dETSg/exec', {method:'POST', mode:'no-cors', body:new URLSearchParams(new FormData(e.target))})
+  fetch('https://script.google.com/macros/library/d/1CgRxDf3b7Uy4N-C3-Hx6TtkWJyo_eYRYqvqqKMD6HaV7AAp2cMkdnwlD/2', {method:'POST', mode:'no-cors', body:new URLSearchParams(new FormData(e.target))})
     .then(function(){ alert('Thanks! We will be in touch.'); e.target.reset(); });
 });
 </script>
